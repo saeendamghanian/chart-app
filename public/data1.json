@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Single Series Chart",
+    "data": [[53, -0.056], [58, null], [63, 0.112]]
+  },
+  {
+    "title": "Multi Series Chart",
+    "data": [[0, [34, 45, 75]], [10, [53, null, 34]], [20, [null, 84, 50]]]
+  }
+]
